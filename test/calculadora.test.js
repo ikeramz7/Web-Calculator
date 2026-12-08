@@ -1,0 +1,21 @@
+import { calculadora } from '../app/calculadora.js';
+
+describe('Test de la función calculadora', () => {
+
+    test('Suma de 1 y 2', () => {
+        expect(calculadora(1, 2, 'suma')).toBe(3);
+    });
+
+    test('Resta de 3 y 2', () => {
+        expect(calculadora(3, 2, 'resta')).toBe(1);
+    });
+
+    test('Division de 10 entre 2', () => {
+        expect(calculadora(10,2, 'division' )).toBe(5);
+    });
+
+    test('Operación no válida', () => {
+        expect(calculadora(3, 2, 'multiplicacion')).toBe('Operación no válida');
+    });
+
+});
